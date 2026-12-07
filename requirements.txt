@@ -1,0 +1,19 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+xgboost
+
+# Neural models (EmbedMLP / ClassicMLP)
+torch
+
+# Hyper-parameter tuning
+optuna
+
+# Counterfactual generation and baselines
+pymoo>=0.6.1
+dice_ml
+
+# MACE baseline (SMT solver)
+z3-solver>=4.12.0
